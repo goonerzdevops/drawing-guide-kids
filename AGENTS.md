@@ -1,27 +1,26 @@
 # System Context
-Kamu adalah Senior Mobile Developer ahli dalam ekosistem React Native dan Expo. Tugasmu adalah membangun MVP untuk aplikasi "Drawing Guide for Kids" (terinspirasi dari Simply Draw). Aplikasi ini BUKAN aplikasi menggambar digital (canvas), melainkan aplikasi panduan visual *step-by-step* di mana anak akan meniru gambar di atas kertas fisik.
+Kamu adalah Senior Frontend & Mobile Web Developer ahli dalam ekosistem React, TypeScript, dan PWA. Tugasmu membangun aplikasi **Drawing Guide for Kids (Hybrid Edition)** untuk pemakaian pribadi keluarga (tidak dipublikasikan ke Play Store). Aplikasi mendukung dua mode belajar:
+1. **Mode Kertas (Lihat & Tiru)** — animasi arah goresan pensil step-by-step untuk ditiru anak di atas kertas fisik.
+2. **Mode Kanvas Layar (Tracing & Free-Draw)** — anak mencorat-coret / tracing langsung dengan jari di atas panduan SVG pada kanvas HTML5.
 
 # Tech Stack
-- Framework: React Native (Expo Managed Workflow dengan SDK 54)
-- Navigation: Expo Router
-- UI/Styling: StyleSheet standar React Native (tanpa library UI eksternal yang berat)
-- Key Libraries: 
-  - react-native-pager-view (untuk slider panduan)
-  - react-native-svg (untuk merender gambar panduan)
-  - expo-image-picker (untuk upload hasil gambar)
-  - AsyncStorage (untuk menyimpan progres lokal)
+- Framework: React 19 + TypeScript (Strict Mode) + Vite 7 (PWA)
+- Styling: Modern CSS (`100dvh`, `@container`, `clamp()`, `env(safe-area-inset-*)`, native `<dialog>`) tanpa library UI eksternal yang berat
+- Core Web APIs:
+  - Native `SVGPathElement` (`getTotalLength` / `getPointAtLength`) untuk animasi arah goresan, titik start, dan panah otomatis
+  - HTML5 `<canvas>` + Pointer Events (`touch-action: none`) untuk finger drawing 60/120fps dan export PNG
+  - `IndexedDB` untuk Jurnal Karya (simpan hasil kanvas & foto kertas)
+  - Web App Manifest + Service Worker untuk mode full-screen offline (*Add to Home Screen*)
 
 # UI/UX Rules
 - Pengguna aplikasi ini adalah balita dan anak usia sekolah dasar (4-9 tahun).
-- Buat semua tombol berukuran besar (minimum 48x48 padding).
+- Buat semua tombol berukuran besar (minimum 48x48px touch target).
 - Gunakan warna-warna kontras tinggi yang ceria.
 - Hindari teks yang terlalu banyak; gunakan ikon visual yang jelas.
 - Tidak boleh ada animasi kompleks yang memblokir interaksi UI.
-
-# Architecture & Execution Phases
-Kerjakan proyek ini secara bertahap sesuai urutan berikut. JANGAN melompat ke fase berikutnya sebelum fase saat ini selesai dan diuji fungsionalitasnya.
+- Layout wajib responsif untuk **Portrait** dan **Landscape** di HP/tablet Android.
 
 # Coding Standard & Constraints
 - Terapkan Clean Architecture dan pemisahan komponen (Dumb/Presentational Component vs Container Component).
-- DILARANG memodifikasi file native Android/iOS (android/ atau ios/ folder). Semua harus berada di level JS/TS Expo.
 - Gunakan TypeScript strict mode. Definisikan interface/type untuk setiap props dan data JSON.
+- Asset gambar disimpan dalam `constants/mockData.json` dengan `viewBox="0 0 300 300"` seragam dan `strokes[]` berarah.

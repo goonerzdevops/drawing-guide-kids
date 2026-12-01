@@ -1,24 +1,410 @@
 {
   "drawings": [
     {
+      "id": "siput",
+      "name": "Siput",
+      "icon": "🐌",
+      "category": "hewan",
+      "viewBox": "0 0 300 300",
+      "steps": [
+        {
+          "step": 1,
+          "part_name": "Cangkang Spiral",
+          "strokes": [
+            {
+              "id": "siput-shell",
+              "d": "M 114 152 A 10 10 0 0 1 134 152 A 22 22 0 0 1 90 152 A 34 34 0 0 1 158 152 A 46 46 0 0 1 66 152 A 58 58 0 0 1 182 152 C 182 212 104 234 68 168",
+              "durationMs": 2800
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "part_name": "Badan Siput",
+          "strokes": [
+            {
+              "id": "siput-body",
+              "d": "M 74 186 C 50 198 56 226 122 226 C 186 226 248 224 248 166 C 248 124 234 114 214 114 C 194 114 182 128 182 150",
+              "durationMs": 2400
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "part_name": "Antena",
+          "strokes": [
+            {
+              "id": "siput-antenna-left",
+              "d": "M 200 116 C 196 102 195 90 201 88 C 206 87 206 101 208 114",
+              "durationMs": 1300
+            },
+            {
+              "id": "siput-antenna-right",
+              "d": "M 224 114 C 226 100 227 87 233 88 C 238 90 236 102 232 117",
+              "durationMs": 1300
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "part_name": "Tunas Daun",
+          "strokes": [
+            {
+              "id": "siput-leaf-left",
+              "d": "M 216 114 C 210 107 207 100 212 97 C 216 95 218 105 216 114",
+              "durationMs": 1100
+            },
+            {
+              "id": "siput-leaf-right",
+              "d": "M 216 114 C 222 107 225 100 220 97 C 216 95 214 105 216 114",
+              "durationMs": 1100
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "part_name": "Wajah Lucu",
+          "strokes": [
+            {
+              "id": "siput-eye-left",
+              "d": "M 206 143 A 4.5 4.5 0 1 0 206 152 A 4.5 4.5 0 1 0 206 143",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 900
+            },
+            {
+              "id": "siput-eye-right",
+              "d": "M 232 143 A 4.5 4.5 0 1 0 232 152 A 4.5 4.5 0 1 0 232 143",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 900
+            },
+            {
+              "id": "siput-smile",
+              "d": "M 214 152 Q 219 159 224 152",
+              "durationMs": 900
+            },
+            {
+              "id": "siput-cheek-left",
+              "d": "M 195 158 A 5 3.2 0 1 0 205 158 A 5 3.2 0 1 0 195 158",
+              "fillColor": "#FF6B8B",
+              "strokeColor": "#FF6B8B",
+              "strokeWidth": 2,
+              "durationMs": 800
+            },
+            {
+              "id": "siput-cheek-right",
+              "d": "M 233 158 A 5 3.2 0 1 0 243 158 A 5 3.2 0 1 0 233 158",
+              "fillColor": "#FF6B8B",
+              "strokeColor": "#FF6B8B",
+              "strokeWidth": 2,
+              "durationMs": 800
+            },
+            {
+              "id": "siput-belly-line",
+              "d": "M 130 226 C 178 214 196 178 218 178 C 234 178 242 186 244 198",
+              "durationMs": 1400
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "part_name": "Siput Selesai!",
+          "strokes": [],
+          "colorFills": [
+            {
+              "id": "fill-body",
+              "d": "M 74 186 C 50 198 56 226 122 226 C 186 226 248 224 248 166 C 248 124 234 114 214 114 C 194 114 182 128 182 150 C 182 198 134 228 79 184 Z",
+              "fill": "#F9D5A7"
+            },
+            {
+              "id": "fill-antenna-left",
+              "d": "M 200 116 C 196 102 195 90 201 88 C 206 87 206 101 208 114 Z",
+              "fill": "#F9D5A7"
+            },
+            {
+              "id": "fill-antenna-right",
+              "d": "M 224 114 C 226 100 227 87 233 88 C 238 90 236 102 232 117 Z",
+              "fill": "#F9D5A7"
+            },
+            {
+              "id": "fill-shell",
+              "d": "M 66 152 A 58 58 0 1 1 182 152 C 182 212 104 234 68 168 A 46 46 0 0 1 66 152 Z",
+              "fill": "#B85D2B"
+            },
+            {
+              "id": "fill-shell-spot-1",
+              "d": "M 134 106 A 9 9 0 1 0 152 106 A 9 9 0 1 0 134 106 Z",
+              "fill": "#8B3F19",
+              "opacity": 0.65
+            },
+            {
+              "id": "fill-shell-spot-2",
+              "d": "M 76 138 A 7 7 0 1 0 90 138 A 7 7 0 1 0 76 138 Z",
+              "fill": "#8B3F19",
+              "opacity": 0.65
+            },
+            {
+              "id": "fill-shell-spot-3",
+              "d": "M 148 182 A 8 8 0 1 0 164 182 A 8 8 0 1 0 148 182 Z",
+              "fill": "#8B3F19",
+              "opacity": 0.65
+            },
+            {
+              "id": "fill-leaf-left",
+              "d": "M 216 114 C 210 107 207 100 212 97 C 216 95 218 105 216 114 Z",
+              "fill": "#7CB342"
+            },
+            {
+              "id": "fill-leaf-right",
+              "d": "M 216 114 C 222 107 225 100 220 97 C 216 95 214 105 216 114 Z",
+              "fill": "#7CB342"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panda",
+      "name": "Panda",
+      "icon": "🐼",
+      "category": "hewan",
+      "viewBox": "0 0 300 300",
+      "steps": [
+        {
+          "step": 1,
+          "part_name": "Lingkaran Kepala",
+          "strokes": [
+            {
+              "id": "panda-head",
+              "d": "M 150 74 C 96 74 66 108 66 158 C 66 208 96 242 150 242 C 204 242 234 208 234 158 C 234 108 204 74 150 74",
+              "durationMs": 2200
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "part_name": "Telinga Bulat",
+          "strokes": [
+            {
+              "id": "panda-ear-left",
+              "d": "M 76 112 C 58 88 70 58 98 62 C 118 65 124 82 116 94",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 1300
+            },
+            {
+              "id": "panda-ear-right",
+              "d": "M 184 94 C 176 82 182 65 202 62 C 230 58 242 88 224 112",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 1300
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "part_name": "Bercak Mata",
+          "strokes": [
+            {
+              "id": "panda-patch-left",
+              "d": "M 114 134 C 96 136 90 158 102 172 C 114 184 134 176 134 156 C 134 140 126 133 114 134",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 1300
+            },
+            {
+              "id": "panda-patch-right",
+              "d": "M 186 134 C 204 136 210 158 198 172 C 186 184 166 176 166 156 C 166 140 174 133 186 134",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 1300
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "part_name": "Bola Mata",
+          "strokes": [
+            {
+              "id": "panda-eye-left",
+              "d": "M 118 148 A 6 6 0 1 0 118 160 A 6 6 0 1 0 118 148",
+              "fillColor": "#FFFFFF",
+              "strokeColor": "#FFFFFF",
+              "strokeWidth": 2.5,
+              "durationMs": 900
+            },
+            {
+              "id": "panda-eye-right",
+              "d": "M 182 148 A 6 6 0 1 0 182 160 A 6 6 0 1 0 182 148",
+              "fillColor": "#FFFFFF",
+              "strokeColor": "#FFFFFF",
+              "strokeWidth": 2.5,
+              "durationMs": 900
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "part_name": "Hidung & Senyum",
+          "strokes": [
+            {
+              "id": "panda-nose",
+              "d": "M 140 180 C 140 174 160 174 160 180 C 160 188 153 193 150 193 C 147 193 140 188 140 180",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 900
+            },
+            {
+              "id": "panda-mouth",
+              "d": "M 134 202 Q 142 214 150 200 Q 158 214 166 202",
+              "durationMs": 1100
+            },
+            {
+              "id": "panda-cheek-left",
+              "d": "M 86 188 A 8 5 0 1 0 102 188 A 8 5 0 1 0 86 188",
+              "fillColor": "#FF85A2",
+              "strokeColor": "#FF85A2",
+              "strokeWidth": 2,
+              "durationMs": 800
+            },
+            {
+              "id": "panda-cheek-right",
+              "d": "M 198 188 A 8 5 0 1 0 214 188 A 8 5 0 1 0 198 188",
+              "fillColor": "#FF85A2",
+              "strokeColor": "#FF85A2",
+              "strokeWidth": 2,
+              "durationMs": 800
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "part_name": "Panda Selesai!",
+          "strokes": [],
+          "colorFills": [
+            {
+              "id": "panda-bg-halo",
+              "d": "M 150 38 A 118 118 0 1 0 150 274 A 118 118 0 1 0 150 38 Z",
+              "fill": "#DCFCE7"
+            },
+            {
+              "id": "panda-face-fill",
+              "d": "M 150 74 C 96 74 66 108 66 158 C 66 208 96 242 150 242 C 204 242 234 208 234 158 C 234 108 204 74 150 74 Z",
+              "fill": "#FFFFFF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "angka-0",
+      "name": "Angka 0",
+      "icon": "0️⃣",
+      "category": "angka",
+      "viewBox": "0 0 300 300",
+      "steps": [
+        {
+          "step": 1,
+          "part_name": "Melingkar dari Atas",
+          "strokes": [
+            {
+              "id": "zero-loop",
+              "d": "M 150 52 C 95 52 78 96 78 150 C 78 204 95 248 150 248 C 205 248 222 204 222 150 C 222 96 205 52 150 52",
+              "durationMs": 2200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "angka-1",
+      "name": "Angka 1",
+      "icon": "1️⃣",
+      "category": "angka",
+      "viewBox": "0 0 300 300",
+      "steps": [
+        {
+          "step": 1,
+          "part_name": "Topi Miring",
+          "strokes": [
+            {
+              "id": "one-cap",
+              "d": "M 106 96 L 154 52",
+              "durationMs": 1100
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "part_name": "Garis Lurus Turun",
+          "strokes": [
+            {
+              "id": "one-stem",
+              "d": "M 154 52 L 154 246",
+              "durationMs": 1400
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "part_name": "Garis Alas",
+          "strokes": [
+            {
+              "id": "one-base",
+              "d": "M 106 246 L 204 246",
+              "durationMs": 1100
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "ikan",
       "name": "Ikan",
       "icon": "🐟",
+      "category": "hewan",
+      "viewBox": "0 0 300 300",
       "steps": [
         {
           "step": 1,
           "part_name": "Badan",
-          "svg_path": "M 20 50 C 20 30 80 30 80 50 C 80 70 20 70 20 50 Z"
+          "strokes": [
+            {
+              "id": "ikan-body",
+              "d": "M 92 150 C 92 94 236 94 236 150 C 236 206 92 206 92 150 Z",
+              "durationMs": 2200
+            }
+          ]
         },
         {
           "step": 2,
           "part_name": "Ekor",
-          "svg_path": "M 25 50 L 5 30 L 5 70 Z"
+          "strokes": [
+            {
+              "id": "ikan-tail",
+              "d": "M 102 150 L 44 102 L 44 198 Z",
+              "durationMs": 1600
+            }
+          ]
         },
         {
           "step": 3,
           "part_name": "Mata & Senyum",
-          "svg_path": "M 62 40 A 3 3 0 1 0 68 40 A 3 3 0 1 0 62 40 M 60 55 Q 65 62 72 55"
+          "strokes": [
+            {
+              "id": "ikan-eye",
+              "d": "M 192 132 A 7 7 0 1 0 206 132 A 7 7 0 1 0 192 132",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 900
+            },
+            {
+              "id": "ikan-smile",
+              "d": "M 186 164 Q 204 180 222 162",
+              "durationMs": 1000
+            }
+          ]
         }
       ]
     },
@@ -26,31 +412,79 @@
       "id": "kucing",
       "name": "Kucing",
       "icon": "🐱",
+      "category": "hewan",
+      "viewBox": "0 0 300 300",
       "steps": [
         {
           "step": 1,
           "part_name": "Kepala",
-          "svg_path": "M 110 80 C 70 80 70 0 150 0 C 230 0 230 80 190 80"
+          "strokes": [
+            {
+              "id": "kucing-head",
+              "d": "M 150 90 C 86 90 72 138 72 178 C 72 222 106 244 150 244 C 194 244 228 222 228 178 C 228 138 214 90 150 90",
+              "durationMs": 2200
+            }
+          ]
         },
         {
           "step": 2,
           "part_name": "Telinga Kiri",
-          "svg_path": "M 115 60 L 95 20 L 140 50 Z"
+          "strokes": [
+            {
+              "id": "kucing-ear-left",
+              "d": "M 92 118 L 76 56 L 128 92",
+              "durationMs": 1300
+            }
+          ]
         },
         {
           "step": 3,
           "part_name": "Telinga Kanan",
-          "svg_path": "M 185 60 L 205 20 L 160 50 Z"
+          "strokes": [
+            {
+              "id": "kucing-ear-right",
+              "d": "M 172 92 L 224 56 L 208 118",
+              "durationMs": 1300
+            }
+          ]
         },
         {
           "step": 4,
           "part_name": "Mata",
-          "svg_path": "M 135 85 A 5 5 0 1 0 145 85 A 5 5 0 1 0 135 85 M 165 85 A 5 5 0 1 0 175 85 A 5 5 0 1 0 165 85"
+          "strokes": [
+            {
+              "id": "kucing-eye-left",
+              "d": "M 112 162 A 7 7 0 1 0 126 162 A 7 7 0 1 0 112 162",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 900
+            },
+            {
+              "id": "kucing-eye-right",
+              "d": "M 174 162 A 7 7 0 1 0 188 162 A 7 7 0 1 0 174 162",
+              "fillColor": "#1E293B",
+              "strokeColor": "#1E293B",
+              "durationMs": 900
+            }
+          ]
         },
         {
           "step": 5,
           "part_name": "Hidung & Mulut",
-          "svg_path": "M 147 100 L 153 100 L 150 105 Z M 145 110 Q 150 115 155 110"
+          "strokes": [
+            {
+              "id": "kucing-nose",
+              "d": "M 142 184 L 158 184 L 150 194 Z",
+              "fillColor": "#FF6B8B",
+              "strokeColor": "#FF6B8B",
+              "durationMs": 900
+            },
+            {
+              "id": "kucing-mouth",
+              "d": "M 134 202 Q 142 214 150 202 Q 158 214 166 202",
+              "durationMs": 1100
+            }
+          ]
         }
       ]
     }
